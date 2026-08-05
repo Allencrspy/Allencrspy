@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I'm Allen 👋
 
-<!--
-**Allencrspy/Allencrspy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer specializing in React, TypeScript, and scalable frontend architecture.
 
-Here are some ideas to get you started:
+I build production-grade web applications with focus on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React architecture
+- TypeScript
+- Performance optimization
+- Design systems
+- State management
+- Real-time applications
+
+
+## Featured Projects
+
+### Tidy - Project Management Platform
+
+A Linear-inspired project management application.
+
+Tech:
+React • TypeScript • Zustand • React Query • Supabase
+
+Highlights:
+- Kanban workflow
+- Optimistic updates
+- Real-time notifications
+- Issue drawer architecture
+- Activity timeline
+- Search system
+
+
+### Music Finder
+
+Music discovery application.
+
+Tech:
+React • TypeScript • Zustand • Firebase
+
+Features:
+- Infinite scrolling
+- Search
+- State management
+- Responsive UI
+
+
+## Tech Stack
+
+Frontend:
+React
+TypeScript
+JavaScript
+Next.js
+
+State:
+Zustand
+Redux
+
+Tools:
+Vite
+Git
+React Query
+
+
+## Currently Learning
+
+- Frontend System Design
+- Web Performance
+- Advanced React Patterns
